@@ -42,7 +42,7 @@ from public data.
 | **settlement** | the outcome settled on a public, non-editable account | project repo | ERC-8275 (settlement axis) |
 | **reputation** | standing is a deterministic function of public settled outcomes | `agent-sdk` | ERC-8275 (reputation axis) |
 
-*(Chain order + ERC pins per the [Composition Note](https://ethereum-magicians.org/t/composition-note-agent-service-consultation-flow-composing-the-agent-ercs-8004-8263-8274-8275-8281-8299-8301-informational/28833). Each pin names the spec that defends the link; some are filed PRs (8004/8001 in-repo, 8275/8299/8309 open), others pre-PR.)*
+*(Chain order + ERC pins per the [Composition Note](https://ethereum-magicians.org/t/composition-note-agent-service-consultation-flow-composing-the-agent-ercs-8004-8263-8274-8275-8281-8299-8301-informational/28833). [ERC-8274](https://github.com/ethereum/ERCs/blob/master/ERCS/erc-8274.md), [ERC-8299](https://github.com/ethereum/ERCs/blob/master/ERCS/erc-8299.md), [ERC-8301](https://github.com/ethereum/ERCs/blob/master/ERCS/erc-8301.md), and [ERC-8309](https://github.com/ethereum/ERCs/blob/master/ERCS/erc-8309.md) are Drafts in Ethereum’s ERC repository.)*
 
 ## Repos
 
@@ -77,7 +77,7 @@ from public data.
 
 **Nothing goes in that a third party can't independently verify from public data.** Every repo —
 on-chain or off — carries a `recompute` / `verify` step near the top of its README. The name is
-earned by what a stranger can re-derive. See [CONTRIBUTING](./CONTRIBUTING.md).
+earned by what a stranger can re-derive. See [CONTRIBUTING](https://github.com/trustless-ai/.github/blob/main/CONTRIBUTING.md).
 
 ## License
 
