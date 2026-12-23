@@ -67,11 +67,19 @@ from public data.
 ### Recompute tooling
 - **[`recompute-kit`](https://github.com/trustless-ai/recompute-kit)** — the zero-dependency recompute scripts every repo's `recompute` / `verify`
   step builds on; the trust anchor a stranger re-derives from public data.
+- **[`lean-replay-watch`](https://github.com/trustless-ai/lean-replay-watch)** — weekly from-source builds of Lean proof
+  projects on x86_64 and arm64, with every module replayed through Lean's kernel after a planted fault that must be
+  rejected. It watches ethereum/lean-sphincs (and the VCVio revision it uses), EthLib's `pq` branch, and note 000011 of
+  anthropics/crypto-notes (and the VCVio revision note 000222 uses). Each verdict is kept apart.
 
 ### Agent contracts test harness
 - **[`verifiable-execution-claim-authorization`](https://github.com/trustless-ai/verifiable-execution-claim-authorization)** —
   research on guarantee preservation across verifiable AI inference, attestations, execution
   receipts, and downstream claims.
+
+### Wallet
+- **[`Trusty-Wallet`](https://github.com/trustless-ai/Trusty-Wallet)** — a trustless, safety-first wallet harness.
+  Asset-safety pods for the post-quantum era, built by independent implementations and checked by blind verification.
 
 ## The one rule
 
